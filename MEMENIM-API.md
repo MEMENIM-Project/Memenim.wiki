@@ -1,6 +1,6 @@
-## Supported 'memenim' user protocol links formats (examples):
+# **Client API**
 
-- v1: ***(obsolete)***
+## v1: ***(obsolete)***
   - Post:
     - memenim://app/showpostid/1
     - memenim://app/v1/showpostid/1
@@ -14,7 +14,8 @@
   - Hash:
     - memenim://app/hash/files/create
     - memenim://app/v1/hash/files/create
-- v2:
+
+## v2:
   - Post:
     - memenim://app/v2/post/show?id=1
   - User:
