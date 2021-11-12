@@ -2,8 +2,6 @@
 
 - [FAQ](FAQ)
 
-## Configuration
-
-- API
+## API
   - [Client API](Client-API)
 
