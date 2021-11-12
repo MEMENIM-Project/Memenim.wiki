@@ -3,5 +3,6 @@
 - [FAQ](FAQ)
 
 ## API
-  - [Client API](Client-API)
+
+- [Client API](Client-API)
 
