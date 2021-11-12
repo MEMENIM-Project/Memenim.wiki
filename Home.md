@@ -2,7 +2,7 @@
 
 Welcome to the MEMENIM documentation!
 
-MEMENIM is a custom client for the [Anonym social network](https://anonym.network/).
+MEMENIM is a free and open source custom client for the [Anonym social network](https://anonym.network/).
 
 Developed on WPF with netcore 3.1 runtime. Currently, the client is only available on Windows (7, 10, 11).
 
