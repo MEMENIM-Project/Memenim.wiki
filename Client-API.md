@@ -1,4 +1,11 @@
+## General:
+  - App:
+    - memenim://app
+    - memenim://app/
+
 ## v1: ***(obsolete)***
+  - App:
+    - memenim://app/v1/
   - Post:
     - memenim://app/showpostid/1
     - memenim://app/v1/showpostid/1
@@ -14,6 +21,8 @@
     - memenim://app/v1/hash/files/create
 
 ## v2:
+  - App:
+    - memenim://app/v2/
   - Post:
     - memenim://app/v2/post/show?id=1
   - User:
